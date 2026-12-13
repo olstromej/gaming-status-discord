@@ -1,3 +1,3 @@
-requests>=2.31.0
-playwright>=1.45.0
-pytz
+# status_check.py uses only the Python standard library.
+# pytest is for the standalone tests.
+pytest>=8.0
